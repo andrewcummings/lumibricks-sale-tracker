@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-11-29T08:31:30.881Z",
+  "generatedAt": "2026-11-30T07:42:36.451Z",
   "events": [
+    {
+      "t": "2026-11-30T07:42:36.451Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 9344822313196,
+      "title": "Christmas Pub (Limited Edition Gift Set)",
+      "url": "https://www.lumibricks.com/products/christmas-pub-limited-edition-gift-set-15014-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_5f3af4ea-bd23-43bd-9110-5a301a69309a.webp?v=1787824442"
+    },
     {
       "t": "2026-11-29T08:31:30.881Z",
       "source": "shopify",
@@ -5328,14 +5337,6 @@
       "compareAt": 124.99,
       "discountPct": 12,
       "promo": "FIRSTORDER12"
-    },
-    {
-      "t": "2026-07-07T04:03:46.685Z",
-      "type": "REMOVED",
-      "id": 8636093825260,
-      "title": "Cow Barn",
-      "url": "https://www.lumibricks.com/products/cow-barn-1368pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_7208ff9b-834e-470c-81d7-f22a82a0b1d3.jpg?v=1724743067"
     }
   ]
 }

@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-11-30T07:42:36.451Z",
+  "generatedAt": "2026-11-30T21:05:48.685Z",
   "events": [
+    {
+      "t": "2026-11-30T21:05:48.685Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 8945489543404,
+      "title": "Sunset Stopover",
+      "url": "https://www.lumibricks.com/products/sunset-stopover-l9082",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/L9082.webp?v=1788514259"
+    },
     {
       "t": "2026-11-30T07:42:36.451Z",
       "source": "shopify",
@@ -5324,19 +5333,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/3_ae51b008-b01b-48f6-9b7c-97af046c044e.webp?v=1783391620",
       "price": 110,
       "available": true
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "SALE_START",
-      "id": 9266043977964,
-      "title": "Misty Forest Cabin",
-      "url": "https://www.lumibricks.com/products/misty-forest-cabin-10015",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/3_ae51b008-b01b-48f6-9b7c-97af046c044e.webp?v=1783391620",
-      "price": 110,
-      "compareAt": 124.99,
-      "discountPct": 12,
-      "promo": "FIRSTORDER12"
     }
   ]
 }

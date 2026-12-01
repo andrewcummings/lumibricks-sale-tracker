@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-30T21:05:48.685Z",
+  "generatedAt": "2026-12-01T10:34:47.329Z",
   "events": [
+    {
+      "t": "2026-12-01T10:34:47.329Z",
+      "source": "shopify",
+      "type": "NEW_PRODUCT",
+      "id": 15471762669804,
+      "title": "Chinatown Restaurant",
+      "url": "https://www.lumibricks.com/products/chinatown-restaurant-19018",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_879c52b0-a2cf-4e62-83c9-fb9211a2e0c5.webp?v=1795773166",
+      "price": 140.8,
+      "available": true
+    },
+    {
+      "t": "2026-12-01T10:34:47.329Z",
+      "source": "shopify",
+      "type": "SALE_START",
+      "id": 15471762669804,
+      "title": "Chinatown Restaurant",
+      "url": "https://www.lumibricks.com/products/chinatown-restaurant-19018",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_879c52b0-a2cf-4e62-83c9-fb9211a2e0c5.webp?v=1795773166",
+      "price": 140.8,
+      "compareAt": 159.99,
+      "discountPct": 12,
+      "promo": "FIRSTORDER12"
+    },
     {
       "t": "2026-11-30T21:05:48.685Z",
       "source": "shopify",
@@ -5311,28 +5335,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/redbrick_row_house_15009_1.jpg?v=1765770899",
       "price": 114.4,
       "from": 91
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "PRICE_RISE",
-      "id": 8948785283308,
-      "title": "Night Glow Drive-in",
-      "url": "https://www.lumibricks.com/products/night-glow-drive-in-l9081",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Lumibricks_Night_Glow_Drive-In_L9081_-_1.jpg?v=1757389767",
-      "price": 96.8,
-      "from": 88
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "NEW_PRODUCT",
-      "id": 9266043977964,
-      "title": "Misty Forest Cabin",
-      "url": "https://www.lumibricks.com/products/misty-forest-cabin-10015",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/3_ae51b008-b01b-48f6-9b7c-97af046c044e.webp?v=1783391620",
-      "price": 110,
-      "available": true
     }
   ]
 }

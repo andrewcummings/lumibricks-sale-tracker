@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T21:05:48.685Z",
+  "generatedAt": "2026-12-01T10:34:47.329Z",
   "store": "https://www.lumibricks.com",
   "totals": {
-    "products": 149,
-    "onSale": 132,
+    "products": 150,
+    "onSale": 133,
     "maxDiscountPct": 15
   },
   "products": [
@@ -228,7 +228,7 @@
       "title": "Western Saloon",
       "handle": "western-saloon",
       "url": "https://www.lumibricks.com/products/western-saloon",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9021V2.0.webp?v=1788512143",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9021_image.webp?v=1796115354",
       "productType": "The Old West",
       "price": 85,
       "compareAt": 99.99,
@@ -258,6 +258,24 @@
       "atLowestEver": false,
       "saleSince": "2026-06-14T18:18:51.284Z",
       "firstSeen": "2026-06-14T16:21:48.924Z"
+    },
+    {
+      "id": 15471762669804,
+      "title": "Chinatown Restaurant",
+      "handle": "chinatown-restaurant-19018",
+      "url": "https://www.lumibricks.com/products/chinatown-restaurant-19018",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_879c52b0-a2cf-4e62-83c9-fb9211a2e0c5.webp?v=1795773166",
+      "productType": "Street Fusion",
+      "price": 140.8,
+      "compareAt": 159.99,
+      "onSale": true,
+      "discountPct": 12,
+      "promo": "FIRSTORDER12",
+      "available": true,
+      "lowestEver": 140.8,
+      "atLowestEver": false,
+      "saleSince": "2026-12-01T10:34:47.329Z",
+      "firstSeen": "2026-12-01T10:34:47.329Z"
     },
     {
       "id": 8557541163244,

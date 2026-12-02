@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-01T10:34:47.329Z",
+  "generatedAt": "2026-12-02T03:59:45.577Z",
   "events": [
+    {
+      "t": "2026-12-02T03:59:45.577Z",
+      "source": "amazon",
+      "type": "PRICE_RISE",
+      "id": 8901501419756,
+      "title": "Bamboo House",
+      "url": "https://www.amazon.com/dp/B0F21DRX47",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/10009_L9075.webp?v=1788510736",
+      "price": 114.99,
+      "from": 97.74
+    },
     {
       "t": "2026-12-01T10:34:47.329Z",
       "source": "shopify",
@@ -5324,17 +5335,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/steamphant_11014_1.png?v=1765244786",
       "price": 48.4,
       "from": 44
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "PRICE_RISE",
-      "id": 9074919309548,
-      "title": "Redbrick Row House",
-      "url": "https://www.lumibricks.com/products/redbrick-row-house-15009",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/redbrick_row_house_15009_1.jpg?v=1765770899",
-      "price": 114.4,
-      "from": 91
     }
   ]
 }

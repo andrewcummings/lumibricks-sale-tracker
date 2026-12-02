@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T19:07:23.913Z",
+  "generatedAt": "2026-12-02T03:59:45.577Z",
   "products": {
     "9027576955116": {
       "asin": "B0FNQNLPK4",
@@ -71,13 +71,13 @@
       "url": "https://www.amazon.com/dp/B0F21DRX47",
       "title": "Bamboo House",
       "amazonTitle": "Lumibricks Bamboo-House Lighting Building-Bricks Set, 2432 Pcs Cottage",
-      "price": 97.74,
-      "compareAt": 103.49,
-      "discountPct": 6,
+      "price": 114.99,
+      "compareAt": null,
+      "discountPct": 0,
       "available": true,
-      "lastChecked": "2026-11-15T14:31:10.602Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 97.74,
-      "atLowestEver": true
+      "atLowestEver": false
     },
     "9146342244588": {
       "asin": "B0GC62KTFX",
@@ -127,7 +127,7 @@
       "compareAt": null,
       "discountPct": 0,
       "available": true,
-      "lastChecked": "2026-11-15T14:31:10.602Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 127.99,
       "atLowestEver": false
     },
@@ -231,7 +231,7 @@
       "compareAt": null,
       "discountPct": 0,
       "available": true,
-      "lastChecked": "2026-11-15T14:31:10.602Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 31.49,
       "atLowestEver": false
     },
@@ -283,7 +283,7 @@
       "compareAt": 339.98,
       "discountPct": 15,
       "available": true,
-      "lastChecked": "2026-11-15T14:31:10.602Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 289.99,
       "atLowestEver": false
     },
@@ -881,7 +881,7 @@
       "compareAt": null,
       "discountPct": 0,
       "available": true,
-      "lastChecked": "2026-11-01T14:03:23.272Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 161.99,
       "atLowestEver": false
     },
@@ -901,13 +901,13 @@
     "9119253364972": {
       "asin": "B0G6J61J8R",
       "url": "https://www.amazon.com/dp/B0G6J61J8R",
-      "title": "Streetball Tour Bus (Retiring Soon)",
-      "amazonTitle": "Lumibricks Street Fusion Streetball Tour Bus Lighting Building Bricks Set - City Town Modular Playset Collection Display kit with Minifigures 1170 Pcs for Adults & Teens & Life Enthusiasts",
+      "title": "Streetball Tour Bus",
+      "amazonTitle": "Lumibricks Street Fusion Streetball Tour Bus Lighting Building Bricks Set - City Town Modular Playset Collection Display kit with Figures 1170 Pcs for Adults & Teens & Life Enthusiasts",
       "price": 74.99,
       "compareAt": null,
       "discountPct": 0,
       "available": true,
-      "lastChecked": "2026-11-01T14:03:23.272Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 37.49,
       "atLowestEver": false
     },
@@ -933,7 +933,7 @@
       "compareAt": null,
       "discountPct": 0,
       "available": true,
-      "lastChecked": "2026-11-01T14:03:23.272Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 25.49,
       "atLowestEver": false
     },
@@ -1128,7 +1128,7 @@
       "compareAt": null,
       "discountPct": 0,
       "available": true,
-      "lastChecked": "2026-11-01T14:03:23.272Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 21.59,
       "atLowestEver": false
     },
@@ -1201,12 +1201,12 @@
       "asin": "B0H1VTJ6GT",
       "url": "https://www.amazon.com/dp/B0H1VTJ6GT",
       "title": "Neon Tech Tower",
-      "amazonTitle": "Lumibricks Cyberpunk Neon-Tech-Tower Lighting Building Bricks Set, 2227pcs",
+      "amazonTitle": "Lumibricks Cyberpunk Neon-Tech-Tower Lighting Building Set, 2,227 Pieces",
       "price": 149.99,
       "compareAt": null,
       "discountPct": 0,
       "available": true,
-      "lastChecked": "2026-11-01T14:03:23.272Z",
+      "lastChecked": "2026-12-02T03:59:45.577Z",
       "lowestEver": 149.99,
       "atLowestEver": false
     },

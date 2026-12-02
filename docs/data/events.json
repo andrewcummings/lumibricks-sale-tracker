@@ -1,6 +1,105 @@
 {
-  "generatedAt": "2026-12-02T03:59:45.577Z",
+  "generatedAt": "2026-12-02T08:39:47.830Z",
   "events": [
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "NEW_PRODUCT",
+      "id": 15470154711276,
+      "title": "Luv's Spinner",
+      "url": "https://www.lumibricks.com/products/luv-s-spinner-23008",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/6829be9c976086cdf9509a06ae0629d8_d2ae3509-e244-40fb-975d-4fab92cf1ca5.webp?v=1796125845",
+      "price": 32.56,
+      "available": true
+    },
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "SALE_START",
+      "id": 15470154711276,
+      "title": "Luv's Spinner",
+      "url": "https://www.lumibricks.com/products/luv-s-spinner-23008",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/6829be9c976086cdf9509a06ae0629d8_d2ae3509-e244-40fb-975d-4fab92cf1ca5.webp?v=1796125845",
+      "price": 32.56,
+      "compareAt": 36.99,
+      "discountPct": 12,
+      "promo": "FIRSTORDER12"
+    },
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "NEW_PRODUCT",
+      "id": 15470153040108,
+      "title": "K's Apartment",
+      "url": "https://www.lumibricks.com/products/k-s-apartment-23003",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/444_7c8a733b-c450-4a77-9b66-053b9724aea3.webp?v=1796126382",
+      "price": 171.6,
+      "available": true
+    },
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "SALE_START",
+      "id": 15470153040108,
+      "title": "K's Apartment",
+      "url": "https://www.lumibricks.com/products/k-s-apartment-23003",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/444_7c8a733b-c450-4a77-9b66-053b9724aea3.webp?v=1796126382",
+      "price": 171.6,
+      "compareAt": 194.99,
+      "discountPct": 12,
+      "promo": "FIRSTORDER12"
+    },
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "NEW_PRODUCT",
+      "id": 15470157398252,
+      "title": "Joi Billboard",
+      "url": "https://www.lumibricks.com/products/joi-billboard-23005",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_eaca4435-9482-41ca-ada7-12b204e6e12b.webp?v=1796191922",
+      "price": 114.4,
+      "available": true
+    },
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "SALE_START",
+      "id": 15470157398252,
+      "title": "Joi Billboard",
+      "url": "https://www.lumibricks.com/products/joi-billboard-23005",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_eaca4435-9482-41ca-ada7-12b204e6e12b.webp?v=1796191922",
+      "price": 114.4,
+      "compareAt": 129.99,
+      "discountPct": 12,
+      "promo": "FIRSTORDER12"
+    },
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 8941147521260,
+      "title": "Horse Stable",
+      "url": "https://www.lumibricks.com/products/horse-stable-f9080",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9080.webp?v=1788517879"
+    },
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 9344822313196,
+      "title": "Christmas Pub (Limited Edition Gift Set)",
+      "url": "https://www.lumibricks.com/products/christmas-pub-limited-edition-gift-set-15014-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_5f3af4ea-bd23-43bd-9110-5a301a69309a.webp?v=1787824442"
+    },
+    {
+      "t": "2026-12-02T08:39:47.830Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 9319922434284,
+      "title": "Christmas Pub",
+      "url": "https://www.lumibricks.com/products/christmas-pub-15014",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Christmas_Pub_09.webp?v=1787821979"
+    },
     {
       "t": "2026-12-02T03:59:45.577Z",
       "source": "amazon",
@@ -5240,101 +5339,6 @@
       "compareAt": 129.99,
       "discountPct": 12,
       "promo": "FIRSTORDER12"
-    },
-    {
-      "t": "2026-07-07T18:06:28.792Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 9041051123948,
-      "title": "Sunrise Lighthouse",
-      "url": "https://www.lumibricks.com/products/sunrise-lighthouse-18007",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_9719b815-7119-4c7a-b003-b4ed9be0c6d2.webp?v=1781263333",
-      "price": 74.8,
-      "from": 81.84
-    },
-    {
-      "t": "2026-07-07T18:06:28.792Z",
-      "source": "shopify",
-      "type": "RESTOCK",
-      "id": 9004272648428,
-      "title": "Midnight Haunted Mansion",
-      "url": "https://www.lumibricks.com/products/midnight-haunted-mansion-l9092",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_1c88abc0-eddd-42ef-9639-e528dc11edf8.webp?v=1781263626"
-    },
-    {
-      "t": "2026-07-07T15:08:30.081Z",
-      "source": "shopify",
-      "type": "OUT_OF_STOCK",
-      "id": 8808104657132,
-      "title": "Steampunk Motorcycle Pursuit",
-      "url": "https://www.lumibricks.com/products/steampunk-motorcycle-pursuit-424pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Steampunk_Motorcycle_Pursuit_F9067_1.jpg?v=1757389768"
-    },
-    {
-      "t": "2026-07-07T11:59:12.488Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 9041065279724,
-      "title": "Western Bank Heist",
-      "url": "https://www.lumibricks.com/products/western-bank-heist-14013",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/western_bank_heist_l9097_1.jpg?v=1762396078",
-      "price": 127.5,
-      "from": 132
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "PRICE_RISE",
-      "id": 8826947895532,
-      "title": "Underground Dance Battle",
-      "url": "https://www.lumibricks.com/products/underground-dance-battle-429pcs-f9069",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_42aa9a46-5d41-44ca-a317-01b14a3605d6.jpg?v=1757389768",
-      "price": 26.4,
-      "from": 25.5
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "PRICE_RISE",
-      "id": 8905343009004,
-      "title": "Turtle Reef Dream",
-      "url": "https://www.lumibricks.com/products/turtle-reef-dream-f9072",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Lumibricks_Turtle_Reef_Dream_F9072_-_1.jpg?v=1757389767",
-      "price": 39.6,
-      "from": 38.25
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "PRICE_RISE",
-      "id": 9004353388780,
-      "title": "Toy Store",
-      "url": "https://www.lumibricks.com/products/toy-store-l9100",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Lumibricks_Toy_Store_L9100_-_1.jpg?v=1758185348",
-      "price": 140.8,
-      "from": 136
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "PRICE_RISE",
-      "id": 9119253364972,
-      "title": "Streetball Tour Bus",
-      "url": "https://www.lumibricks.com/products/streetball-tour-bus-19010",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/streetball_tour_bus_19010_1.jpg?v=1769492779",
-      "price": 66,
-      "from": 52.5
-    },
-    {
-      "t": "2026-07-07T08:28:33.663Z",
-      "source": "shopify",
-      "type": "PRICE_RISE",
-      "id": 9074917966060,
-      "title": "Steamphant",
-      "url": "https://www.lumibricks.com/products/steamphant-11014",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/steamphant_11014_1.png?v=1765244786",
-      "price": 48.4,
-      "from": 44
     }
   ]
 }

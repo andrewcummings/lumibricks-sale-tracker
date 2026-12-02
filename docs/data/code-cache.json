@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:34:47.329Z",
+  "generatedAt": "2026-12-02T08:39:47.830Z",
   "codes": {
     "BESTDEAL15": {
       "status": "manual",
@@ -56,6 +56,21 @@
     "15470148387052": {
       "original": 159.99,
       "final": 140.8,
+      "code": "FIRSTORDER12"
+    },
+    "15470153040108": {
+      "original": 194.99,
+      "final": 171.6,
+      "code": "FIRSTORDER12"
+    },
+    "15470154711276": {
+      "original": 36.99,
+      "final": 32.56,
+      "code": "FIRSTORDER12"
+    },
+    "15470157398252": {
+      "original": 129.99,
+      "final": 114.4,
       "code": "FIRSTORDER12"
     },
     "15471762669804": {
@@ -246,6 +261,11 @@
     "8905360408812": {
       "original": 39.99,
       "final": 35.2,
+      "code": "FIRSTORDER12"
+    },
+    "8941147521260": {
+      "original": 56.99,
+      "final": 50.16,
       "code": "FIRSTORDER12"
     },
     "8944774775020": {
@@ -646,16 +666,6 @@
     "9319921975532": {
       "original": 39.99,
       "final": 35.2,
-      "code": "FIRSTORDER12"
-    },
-    "9319922434284": {
-      "original": 119.99,
-      "final": 105.6,
-      "code": "FIRSTORDER12"
-    },
-    "9344822313196": {
-      "original": 124.99,
-      "final": 110,
       "code": "FIRSTORDER12"
     },
     "9367610786028": {

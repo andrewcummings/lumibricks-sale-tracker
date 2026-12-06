@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-06T16:18:32.291Z",
+  "generatedAt": "2026-12-06T23:10:19.943Z",
   "events": [
+    {
+      "t": "2026-12-06T23:10:19.943Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8732444786924,
+      "title": "Chili Dog Trailer",
+      "url": "https://www.lumibricks.com/products/chili-dog-trailer-515pcs-v2-0",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9046.webp?v=1788508626"
+    },
     {
       "t": "2026-12-06T16:18:32.291Z",
       "source": "shopify",
@@ -5324,17 +5333,6 @@
       "title": "7 Ports USB Hub 2.0 USB Splitter White-Not for sale, points redemption only",
       "url": "https://www.lumibricks.com/products/7-ports-usb-hub-2-0-usb-splitter-white-not-for-sale-points-redemption-only",
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/white-usb-hub-usb-splitter_700x_b455aa4a-b981-41df-bd8e-cc9c9483f2cf.webp?v=1733724824"
-    },
-    {
-      "t": "2026-07-08T10:26:16.214Z",
-      "source": "shopify",
-      "type": "NEW_PRODUCT",
-      "id": 9263581495532,
-      "title": "Seafood Restaurant",
-      "url": "https://www.lumibricks.com/products/seafood-restaurant-18010",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_6fb1369f-5aed-4794-81a7-ebd34f075367.webp?v=1783481925",
-      "price": 114.4,
-      "available": true
     }
   ]
 }

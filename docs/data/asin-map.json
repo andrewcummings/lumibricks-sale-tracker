@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:55:42.427Z",
+  "generatedAt": "2026-12-07T21:30:42.667Z",
   "map": {
     "7933167501548": {
       "title": "A-Frame Cabin",
@@ -1132,6 +1132,34 @@
       "score": 0.67,
       "status": "matched",
       "checkedAt": "2026-11-16T18:04:06.484Z"
+    },
+    "15470154711276": {
+      "title": "Luv's Spinner",
+      "asin": null,
+      "status": "error",
+      "error": "ScraperAPI HTTP 403: {\"message\":\"You have exhausted the API Credits available in this monthly cycle. You can upgrade your subscription or enable overages from your dashboard (https://dashboard.scraperapi.com/billing). For",
+      "checkedAt": "2026-12-07T21:30:42.667Z"
+    },
+    "15470157398252": {
+      "title": "Joi Billboard",
+      "asin": null,
+      "status": "error",
+      "error": "ScraperAPI HTTP 403: {\"message\":\"You have exhausted the API Credits available in this monthly cycle. You can upgrade your subscription or enable overages from your dashboard (https://dashboard.scraperapi.com/billing). For",
+      "checkedAt": "2026-12-07T21:30:42.667Z"
+    },
+    "15470153040108": {
+      "title": "K's Apartment",
+      "asin": null,
+      "status": "error",
+      "error": "ScraperAPI HTTP 403: {\"message\":\"You have exhausted the API Credits available in this monthly cycle. You can upgrade your subscription or enable overages from your dashboard (https://dashboard.scraperapi.com/billing). For",
+      "checkedAt": "2026-12-07T21:30:42.667Z"
+    },
+    "15471762669804": {
+      "title": "Chinatown Restaurant",
+      "asin": null,
+      "status": "error",
+      "error": "ScraperAPI HTTP 403: {\"message\":\"You have exhausted the API Credits available in this monthly cycle. You can upgrade your subscription or enable overages from your dashboard (https://dashboard.scraperapi.com/billing). For",
+      "checkedAt": "2026-12-07T21:30:42.667Z"
     }
   }
 }

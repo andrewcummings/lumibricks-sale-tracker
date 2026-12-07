@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T23:10:19.943Z",
+  "generatedAt": "2026-12-07T07:36:49.338Z",
   "store": "https://www.lumibricks.com",
   "totals": {
-    "products": 153,
-    "onSale": 136,
+    "products": 152,
+    "onSale": 135,
     "maxDiscountPct": 15
   },
   "products": [
@@ -330,24 +330,6 @@
       "atLowestEver": false,
       "saleSince": "2026-12-01T10:34:47.329Z",
       "firstSeen": "2026-12-01T10:34:47.329Z"
-    },
-    {
-      "id": 8557541163244,
-      "title": "The Hen House",
-      "handle": "the-hen-house",
-      "url": "https://www.lumibricks.com/products/the-hen-house",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9034.webp?v=1788517051",
-      "productType": "Farm Life",
-      "price": 22,
-      "compareAt": 24.99,
-      "onSale": true,
-      "discountPct": 12,
-      "promo": "FIRSTORDER12",
-      "available": false,
-      "lowestEver": 22,
-      "atLowestEver": true,
-      "saleSince": "2026-06-14T18:18:51.284Z",
-      "firstSeen": "2026-06-14T16:21:48.924Z"
     },
     {
       "id": 15470148387052,
@@ -2125,7 +2107,7 @@
       "onSale": true,
       "discountPct": 12,
       "promo": "FIRSTORDER12",
-      "available": true,
+      "available": false,
       "lowestEver": 33.44,
       "atLowestEver": true,
       "saleSince": "2026-06-14T18:18:51.284Z",
@@ -2521,7 +2503,7 @@
       "onSale": false,
       "discountPct": 0,
       "promo": null,
-      "available": false,
+      "available": true,
       "lowestEver": 13.99,
       "atLowestEver": true,
       "saleSince": null,

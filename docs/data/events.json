@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-08T07:30:02.145Z",
+  "generatedAt": "2026-12-08T20:11:37.836Z",
   "events": [
+    {
+      "t": "2026-12-08T20:11:37.836Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8875297669356,
+      "title": "Future Bus",
+      "url": "https://www.lumibricks.com/products/future-bus-605pcs-f9060",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9060.webp?v=1786954463"
+    },
     {
       "t": "2026-12-08T07:30:02.145Z",
       "source": "shopify",
@@ -5314,17 +5323,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_0cc85d2f-da41-4be6-a972-178fca464561.jpg?v=1737612849",
       "price": 29.92,
       "from": 37.84
-    },
-    {
-      "t": "2026-07-14T11:36:59.329Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8768580944108,
-      "title": "Bee Farm",
-      "url": "https://www.lumibricks.com/products/bee-farm-1274pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_46c7da05-14db-4a44-b67b-602ebd4dd6a0.jpg?v=1736475827",
-      "price": 61.6,
-      "from": 66
     }
   ]
 }

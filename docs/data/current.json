@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T21:39:07.421Z",
+  "generatedAt": "2026-12-08T07:30:02.145Z",
   "store": "https://www.lumibricks.com",
   "totals": {
     "products": 152,
-    "onSale": 135,
+    "onSale": 134,
     "maxDiscountPct": 15
   },
   "products": [
@@ -2006,24 +2006,6 @@
       "firstSeen": "2026-06-14T16:21:48.924Z"
     },
     {
-      "id": 8875297669356,
-      "title": "Future Bus",
-      "handle": "future-bus-605pcs-f9060",
-      "url": "https://www.lumibricks.com/products/future-bus-605pcs-f9060",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9060.webp?v=1786954463",
-      "productType": "Cyberpunk",
-      "price": 35.2,
-      "compareAt": 39.99,
-      "onSale": true,
-      "discountPct": 12,
-      "promo": "FIRSTORDER12",
-      "available": true,
-      "lowestEver": 32,
-      "atLowestEver": false,
-      "saleSince": "2026-06-14T18:18:51.284Z",
-      "firstSeen": "2026-06-14T16:21:48.924Z"
-    },
-    {
       "id": 8869585682668,
       "title": "Steampunk Watch Tower",
       "handle": "steampunk-watch-tower-2744pcs-f9070",
@@ -2197,7 +2179,7 @@
       "onSale": true,
       "discountPct": 12,
       "promo": "FIRSTORDER12",
-      "available": false,
+      "available": true,
       "lowestEver": 29.92,
       "atLowestEver": true,
       "saleSince": "2026-06-14T18:18:51.284Z",
@@ -2560,6 +2542,24 @@
       "available": true,
       "lowestEver": 14.99,
       "atLowestEver": true,
+      "saleSince": null,
+      "firstSeen": "2026-06-14T16:21:48.924Z"
+    },
+    {
+      "id": 8875297669356,
+      "title": "Future Bus",
+      "handle": "future-bus-605pcs-f9060",
+      "url": "https://www.lumibricks.com/products/future-bus-605pcs-f9060",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9060.webp?v=1786954463",
+      "productType": "Cyberpunk",
+      "price": 39.99,
+      "compareAt": null,
+      "onSale": false,
+      "discountPct": 0,
+      "promo": null,
+      "available": true,
+      "lowestEver": 32,
+      "atLowestEver": false,
       "saleSince": null,
       "firstSeen": "2026-06-14T16:21:48.924Z"
     },

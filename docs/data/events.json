@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-07T21:39:07.421Z",
+  "generatedAt": "2026-12-08T07:30:02.145Z",
   "events": [
+    {
+      "t": "2026-12-08T07:30:02.145Z",
+      "source": "shopify",
+      "type": "SALE_END",
+      "id": 8875297669356,
+      "title": "Future Bus",
+      "url": "https://www.lumibricks.com/products/future-bus-605pcs-f9060",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9060.webp?v=1786954463",
+      "price": 39.99
+    },
+    {
+      "t": "2026-12-08T07:30:02.145Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 8732444786924,
+      "title": "Chili Dog Trailer",
+      "url": "https://www.lumibricks.com/products/chili-dog-trailer-515pcs-v2-0",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9046.webp?v=1788508626"
+    },
     {
       "t": "2026-12-07T21:39:07.421Z",
       "source": "shopify",
@@ -5306,24 +5325,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_46c7da05-14db-4a44-b67b-602ebd4dd6a0.jpg?v=1736475827",
       "price": 61.6,
       "from": 66
-    },
-    {
-      "t": "2026-07-14T09:09:40.817Z",
-      "source": "shopify",
-      "type": "OUT_OF_STOCK",
-      "id": 8739355197676,
-      "title": "7 Ports USB Hub 2.0 USB Splitter White-Not for sale, points redemption only",
-      "url": "https://www.lumibricks.com/products/7-ports-usb-hub-2-0-usb-splitter-white-not-for-sale-points-redemption-only",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/white-usb-hub-usb-splitter_700x_b455aa4a-b981-41df-bd8e-cc9c9483f2cf.webp?v=1733724824"
-    },
-    {
-      "t": "2026-07-13T15:45:39.443Z",
-      "source": "shopify",
-      "type": "RESTOCK",
-      "id": 8739355197676,
-      "title": "7 Ports USB Hub 2.0 USB Splitter White-Not for sale, points redemption only",
-      "url": "https://www.lumibricks.com/products/7-ports-usb-hub-2-0-usb-splitter-white-not-for-sale-points-redemption-only",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/white-usb-hub-usb-splitter_700x_b455aa4a-b981-41df-bd8e-cc9c9483f2cf.webp?v=1733724824"
     }
   ]
 }

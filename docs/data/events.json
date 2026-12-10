@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-08T20:11:37.836Z",
+  "generatedAt": "2026-12-10T09:19:32.461Z",
   "events": [
+    {
+      "t": "2026-12-10T09:19:32.461Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 9344822313196,
+      "title": "Christmas Pub (Limited Edition Gift Set)",
+      "url": "https://www.lumibricks.com/products/christmas-pub-limited-edition-gift-set-15014-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_5f3af4ea-bd23-43bd-9110-5a301a69309a.webp?v=1787824442"
+    },
     {
       "t": "2026-12-08T20:11:37.836Z",
       "source": "shopify",
@@ -5312,17 +5321,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Factory_House_of_Music_2654pcs_F9068_1.jpg?v=1757400114",
       "price": 145.2,
       "from": 149.6
-    },
-    {
-      "t": "2026-07-14T11:36:59.329Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8732444786924,
-      "title": "Chili Dog Trailer",
-      "url": "https://www.lumibricks.com/products/chili-dog-trailer-515pcs-v2-0",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_0cc85d2f-da41-4be6-a972-178fca464561.jpg?v=1737612849",
-      "price": 29.92,
-      "from": 37.84
     }
   ]
 }

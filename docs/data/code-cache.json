@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:30:02.145Z",
+  "generatedAt": "2026-12-10T09:19:32.461Z",
   "codes": {
     "BESTDEAL15": {
       "status": "manual",
@@ -651,6 +651,11 @@
     "9319921975532": {
       "original": 39.99,
       "final": 35.2,
+      "code": "FIRSTORDER12"
+    },
+    "9344822313196": {
+      "original": 124.99,
+      "final": 110,
       "code": "FIRSTORDER12"
     },
     "9367610786028": {

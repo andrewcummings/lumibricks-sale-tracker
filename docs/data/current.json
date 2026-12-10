@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:11:37.836Z",
+  "generatedAt": "2026-12-10T09:19:32.461Z",
   "store": "https://www.lumibricks.com",
   "totals": {
     "products": 152,
@@ -523,7 +523,7 @@
       "onSale": true,
       "discountPct": 12,
       "promo": "FIRSTORDER12",
-      "available": false,
+      "available": true,
       "lowestEver": 110,
       "atLowestEver": true,
       "saleSince": "2026-09-01T04:43:18.837Z",

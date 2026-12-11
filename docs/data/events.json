@@ -1,6 +1,37 @@
 {
-  "generatedAt": "2026-12-10T09:19:32.461Z",
+  "generatedAt": "2026-12-11T03:11:56.517Z",
   "events": [
+    {
+      "t": "2026-12-11T03:11:56.517Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 8776890450156,
+      "title": "Graffiti Bus Stop",
+      "url": "https://www.lumibricks.com/products/graffiti-bus-stop-514pcs",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/23_add933c0-d48d-47da-8624-c65182b9f795.jpg?v=1788508818"
+    },
+    {
+      "t": "2026-12-11T03:11:56.517Z",
+      "source": "shopify",
+      "type": "SALE_START",
+      "id": 8875297669356,
+      "title": "Future Bus",
+      "url": "https://www.lumibricks.com/products/future-bus-605pcs-f9060",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9060.webp?v=1786954463",
+      "price": 35.2,
+      "compareAt": 39.99,
+      "discountPct": 12,
+      "promo": "FIRSTORDER12"
+    },
+    {
+      "t": "2026-12-11T03:11:56.517Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 8875297669356,
+      "title": "Future Bus",
+      "url": "https://www.lumibricks.com/products/future-bus-605pcs-f9060",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9060.webp?v=1786954463"
+    },
     {
       "t": "2026-12-10T09:19:32.461Z",
       "source": "shopify",
@@ -5288,39 +5319,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Lumibricks_horse_stable_f9080_-_1.jpg?v=1757389768",
       "price": 50.16,
       "from": 55.44
-    },
-    {
-      "t": "2026-07-14T11:36:59.329Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 9210632143084,
-      "title": "Graffiti Crew",
-      "url": "https://www.lumibricks.com/products/graffiti-crew-19013",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1200_ef6baa16-7ec0-48e9-b560-68bf9f8ab8b2.webp?v=1778666529",
-      "price": 33.44,
-      "from": 37.84
-    },
-    {
-      "t": "2026-07-14T11:36:59.329Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8776890450156,
-      "title": "Graffiti Bus Stop",
-      "url": "https://www.lumibricks.com/products/graffiti-bus-stop-514pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_773ade56-5df7-4d31-ace7-47016932674c.jpg?v=1737366191",
-      "price": 33.44,
-      "from": 38.72
-    },
-    {
-      "t": "2026-07-14T11:36:59.329Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8838360432876,
-      "title": "Factory House of Music",
-      "url": "https://www.lumibricks.com/products/factory-house-of-music-265pcs-f9068",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Factory_House_of_Music_2654pcs_F9068_1.jpg?v=1757400114",
-      "price": 145.2,
-      "from": 149.6
     }
   ]
 }

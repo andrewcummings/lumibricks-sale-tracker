@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-11T03:11:56.517Z",
+  "generatedAt": "2026-12-13T17:19:14.337Z",
   "events": [
+    {
+      "t": "2026-12-13T17:19:14.337Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8732444786924,
+      "title": "Chili Dog Trailer",
+      "url": "https://www.lumibricks.com/products/chili-dog-trailer-515pcs-v2-0",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9046.webp?v=1788508626"
+    },
     {
       "t": "2026-12-11T03:11:56.517Z",
       "source": "shopify",
@@ -5308,17 +5317,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/7aa9b238bc765e6ac8641e694ffbd757_16c6f04c-a58f-467b-a47b-f9d143738e21.webp?v=1781007929",
       "price": 105.6,
       "from": 115.28
-    },
-    {
-      "t": "2026-07-14T11:36:59.329Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8941147521260,
-      "title": "Horse Stable",
-      "url": "https://www.lumibricks.com/products/horse-stable-f9080",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Lumibricks_horse_stable_f9080_-_1.jpg?v=1757389768",
-      "price": 50.16,
-      "from": 55.44
     }
   ]
 }

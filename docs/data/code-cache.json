@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:37:01.629Z",
+  "generatedAt": "2026-12-15T04:50:31.091Z",
   "codes": {
     "BESTDEAL15": {
       "status": "manual",
@@ -32,76 +32,5 @@
       "firstSeen": "2026-06-15T01:29:42.567Z"
     }
   },
-  "lastDiscounts": {
-    "8023667507436": {
-      "original": 99.99,
-      "final": 85,
-      "code": "BESTDEAL15"
-    },
-    "8073892102380": {
-      "original": 99.99,
-      "final": 85,
-      "code": "BESTDEAL15"
-    },
-    "8615835566316": {
-      "original": 89.99,
-      "final": 76.5,
-      "code": "BESTDEAL15"
-    },
-    "8702752784620": {
-      "original": 169.99,
-      "final": 144.5,
-      "code": "BESTDEAL15"
-    },
-    "8740988616940": {
-      "original": 134.99,
-      "final": 114.75,
-      "code": "BESTDEAL15"
-    },
-    "8875237900524": {
-      "original": 129.99,
-      "final": 110.5,
-      "code": "BESTDEAL15"
-    },
-    "8944774775020": {
-      "original": 179.99,
-      "final": 153,
-      "code": "BESTDEAL15"
-    },
-    "8966977978604": {
-      "original": 119.99,
-      "final": 102,
-      "code": "BESTDEAL15"
-    },
-    "9004339560684": {
-      "original": 129.99,
-      "final": 110.5,
-      "code": "BESTDEAL15"
-    },
-    "9027576955116": {
-      "original": 145.99,
-      "final": 124.1,
-      "code": "BESTDEAL15"
-    },
-    "9041051123948": {
-      "original": 84.99,
-      "final": 72.25,
-      "code": "BESTDEAL15"
-    },
-    "9074919735532": {
-      "original": 149.99,
-      "final": 127.5,
-      "code": "BESTDEAL15"
-    },
-    "9089909588204": {
-      "original": 169.99,
-      "final": 144.5,
-      "code": "BESTDEAL15"
-    },
-    "9199088697580": {
-      "original": 34.99,
-      "final": 29.75,
-      "code": "BESTDEAL15"
-    }
-  }
+  "lastDiscounts": {}
 }

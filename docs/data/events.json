@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-15T04:50:31.091Z",
+  "generatedAt": "2026-12-16T00:58:51.740Z",
   "events": [
+    {
+      "t": "2026-12-16T00:58:51.740Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 9077998387436,
+      "title": "Iron Empire Printed Bricks Pack",
+      "url": "https://www.lumibricks.com/products/iron-empire-printed-bricks-pack-11018",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/iron_empire_printed_bricks_pack_11018_1.jpg?v=1764582789"
+    },
+    {
+      "t": "2026-12-16T00:58:51.740Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 8875297669356,
+      "title": "Future Bus",
+      "url": "https://www.lumibricks.com/products/future-bus-605pcs-f9060",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9060.webp?v=1786954463"
+    },
+    {
+      "t": "2026-12-16T00:58:51.740Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 9344822313196,
+      "title": "Christmas Pub (Limited Edition Gift Set)",
+      "url": "https://www.lumibricks.com/products/christmas-pub-limited-edition-gift-set-15014-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_5f3af4ea-bd23-43bd-9110-5a301a69309a.webp?v=1787824442"
+    },
     {
       "t": "2026-12-15T04:50:31.091Z",
       "source": "shopify",
@@ -5149,41 +5176,6 @@
       "compareAt": 29.99,
       "discountPct": 12,
       "promo": "FIRSTORDER12"
-    },
-    {
-      "t": "2026-08-03T08:34:44.414Z",
-      "source": "shopify",
-      "type": "NEW_PRODUCT",
-      "id": 9290008854764,
-      "title": "Dutch Windmill Millhouse",
-      "url": "https://www.lumibricks.com/products/dutch-windmill-millhouse-16012",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_dd2d65b9-0bf2-4c6c-b25d-ec8b1a0a4767.webp?v=1785322740",
-      "price": 88,
-      "available": true
-    },
-    {
-      "t": "2026-08-03T08:34:44.414Z",
-      "source": "shopify",
-      "type": "SALE_START",
-      "id": 9290008854764,
-      "title": "Dutch Windmill Millhouse",
-      "url": "https://www.lumibricks.com/products/dutch-windmill-millhouse-16012",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_dd2d65b9-0bf2-4c6c-b25d-ec8b1a0a4767.webp?v=1785322740",
-      "price": 88,
-      "compareAt": 99.99,
-      "discountPct": 12,
-      "promo": "FIRSTORDER12"
-    },
-    {
-      "t": "2026-08-03T08:34:44.414Z",
-      "source": "shopify",
-      "type": "NEW_PRODUCT",
-      "id": 9289967993068,
-      "title": "Brick Art Gallery Box",
-      "url": "https://www.lumibricks.com/products/brick-art-gallery-box-15019",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/20260730-164822.webp?v=1785401400",
-      "price": 26.4,
-      "available": true
     }
   ]
 }

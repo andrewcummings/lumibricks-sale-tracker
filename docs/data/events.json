@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-16T02:48:41.867Z",
+  "generatedAt": "2026-12-16T12:15:34.308Z",
   "events": [
+    {
+      "t": "2026-12-16T12:15:34.308Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 9233543069932,
+      "title": "Train Track Expansion Accessories",
+      "url": "https://www.lumibricks.com/products/train-track-expansion-accessories-15006n",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/77ad065df0cdbabb08cf4475f046f61b.webp?v=1780630926"
+    },
     {
       "t": "2026-12-16T02:48:41.867Z",
       "source": "amazon",
@@ -5176,19 +5185,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Christmas_Pub_09.webp?v=1787821979",
       "price": 105.6,
       "available": true
-    },
-    {
-      "t": "2026-09-01T04:43:18.837Z",
-      "source": "shopify",
-      "type": "SALE_START",
-      "id": 9319922434284,
-      "title": "Christmas Pub",
-      "url": "https://www.lumibricks.com/products/christmas-pub-15014",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Christmas_Pub_09.webp?v=1787821979",
-      "price": 105.6,
-      "compareAt": 119.99,
-      "discountPct": 12,
-      "promo": "FIRSTORDER12"
     }
   ]
 }

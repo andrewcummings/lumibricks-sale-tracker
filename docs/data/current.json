@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:58:51.740Z",
+  "generatedAt": "2026-12-16T12:15:34.308Z",
   "store": "https://www.lumibricks.com",
   "totals": {
     "products": 152,
@@ -2395,7 +2395,7 @@
       "onSale": false,
       "discountPct": 0,
       "promo": null,
-      "available": true,
+      "available": false,
       "lowestEver": 24,
       "atLowestEver": false,
       "saleSince": null,

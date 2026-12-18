@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T12:15:34.308Z",
+  "generatedAt": "2026-12-18T07:57:23.027Z",
   "store": "https://www.lumibricks.com",
   "totals": {
-    "products": 152,
+    "products": 150,
     "onSale": 2,
     "maxDiscountPct": 12
   },
@@ -78,24 +78,6 @@
       "atLowestEver": true,
       "saleSince": null,
       "firstSeen": "2026-06-14T16:21:48.924Z"
-    },
-    {
-      "id": 9313415233772,
-      "title": "5-Pack Minifigure Blind Box-Not for sale, points redemption only",
-      "handle": "5-pack-minifigure-blind-box",
-      "url": "https://www.lumibricks.com/products/5-pack-minifigure-blind-box",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/f928b4c31d18971670fa660b382297d7.webp?v=1784201702",
-      "productType": "POINTS REDEMPTION",
-      "price": 19.99,
-      "compareAt": null,
-      "onSale": false,
-      "discountPct": 0,
-      "promo": null,
-      "available": false,
-      "lowestEver": 19.99,
-      "atLowestEver": true,
-      "saleSince": null,
-      "firstSeen": "2026-07-28T09:39:58.517Z"
     },
     {
       "id": 8739355197676,
@@ -584,26 +566,8 @@
       "firstSeen": "2026-06-14T16:21:48.924Z"
     },
     {
-      "id": 9386928079084,
-      "title": "Cyberpunk Backpack-Not for sale, points redemption only",
-      "handle": "cyberpunk-backpack",
-      "url": "https://www.lumibricks.com/products/cyberpunk-backpack",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/8a244ffec3e7f4051e5aaa5095781f6c.webp?v=1787284449",
-      "productType": "POINTS REDEMPTION",
-      "price": 39.99,
-      "compareAt": null,
-      "onSale": false,
-      "discountPct": 0,
-      "promo": null,
-      "available": true,
-      "lowestEver": 39.99,
-      "atLowestEver": false,
-      "saleSince": null,
-      "firstSeen": "2026-10-15T07:14:58.219Z"
-    },
-    {
       "id": 9199091482860,
-      "title": "Cyberpunk Police HQ",
+      "title": "Cyber Police HQ",
       "handle": "cyberpunk-police-hq-17009",
       "url": "https://www.lumibricks.com/products/cyberpunk-police-hq-17009",
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/17009.webp?v=1786954464",
@@ -1088,24 +1052,6 @@
       "firstSeen": "2026-06-14T16:21:48.924Z"
     },
     {
-      "id": 9381041438956,
-      "title": "Iron Empire Printed Bricks Pack-For Points Redemption, Free Shipping",
-      "handle": "iron-empire-printed-bricks-pack-points-redemption",
-      "url": "https://www.lumibricks.com/products/iron-empire-printed-bricks-pack-points-redemption",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/iron_empire_printed_bricks_pack_11018_1.jpg?v=1764582789",
-      "productType": "POINTS REDEMPTION",
-      "price": 29.99,
-      "compareAt": null,
-      "onSale": false,
-      "discountPct": 0,
-      "promo": null,
-      "available": false,
-      "lowestEver": 29.99,
-      "atLowestEver": true,
-      "saleSince": null,
-      "firstSeen": "2026-08-19T06:54:36.876Z"
-    },
-    {
       "id": 9074919669996,
       "title": "Italian Homestyle Restaurant",
       "handle": "ltalian-homestyle-restaurant-15010",
@@ -1536,6 +1482,24 @@
       "atLowestEver": false,
       "saleSince": null,
       "firstSeen": "2026-11-10T16:55:47.896Z"
+    },
+    {
+      "id": 9386928079084,
+      "title": "Neoncity Cyber Backpack-Not for sale, points redemption only",
+      "handle": "cyberpunk-backpack",
+      "url": "https://www.lumibricks.com/products/cyberpunk-backpack",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/8a244ffec3e7f4051e5aaa5095781f6c.webp?v=1787284449",
+      "productType": "POINTS REDEMPTION",
+      "price": 39.99,
+      "compareAt": null,
+      "onSale": false,
+      "discountPct": 0,
+      "promo": null,
+      "available": true,
+      "lowestEver": 39.99,
+      "atLowestEver": false,
+      "saleSince": null,
+      "firstSeen": "2026-10-15T07:14:58.219Z"
     },
     {
       "id": 15470145077484,

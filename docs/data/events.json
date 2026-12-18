@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-18T07:57:23.027Z",
+  "generatedAt": "2026-12-18T14:53:21.344Z",
   "events": [
+    {
+      "t": "2026-12-18T14:53:21.344Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8976834101484,
+      "title": "1x3 USB connector 45cm-Not for Sale, points redemption only",
+      "url": "https://www.lumibricks.com/products/1x3-usb-connector",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1x3_USB_connector_LLA03.jpg?v=1757389767"
+    },
     {
       "t": "2026-12-18T07:57:23.027Z",
       "type": "REMOVED",
@@ -5166,17 +5175,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9038.webp?v=1788233366",
       "price": 71.5,
       "from": 96.8
-    },
-    {
-      "t": "2026-09-01T04:43:18.837Z",
-      "source": "shopify",
-      "type": "NEW_PRODUCT",
-      "id": 9344822313196,
-      "title": "Christmas Pub (Limited Edition Gift Set)",
-      "url": "https://www.lumibricks.com/products/christmas-pub-limited-edition-gift-set-15014-2",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_5f3af4ea-bd23-43bd-9110-5a301a69309a.webp?v=1787824442",
-      "price": 110,
-      "available": true
     }
   ]
 }

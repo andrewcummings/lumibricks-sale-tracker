@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-22T03:44:50.928Z",
+  "generatedAt": "2026-12-22T11:15:43.155Z",
   "events": [
+    {
+      "t": "2026-12-22T11:15:43.155Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8945489543404,
+      "title": "Sunset Stopover",
+      "url": "https://www.lumibricks.com/products/sunset-stopover-l9082",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/L9082.webp?v=1788514259"
+    },
+    {
+      "t": "2026-12-22T11:15:43.155Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 9319922434284,
+      "title": "Christmas Pub",
+      "url": "https://www.lumibricks.com/products/christmas-pub-15014",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Christmas_Pub_09.webp?v=1787821979"
+    },
     {
       "t": "2026-12-22T03:44:50.928Z",
       "source": "shopify",
@@ -5148,28 +5166,6 @@
       "title": "K's Spinner",
       "url": "https://www.lumibricks.com/products/k-s-spinner-23001",
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/3_a4678f36-1a42-420d-b854-781d5e9e2f7d.webp?v=1784536444"
-    },
-    {
-      "t": "2026-09-01T04:43:18.837Z",
-      "source": "shopify",
-      "type": "PRICE_RISE",
-      "id": 9199088697580,
-      "title": "Ranger Camp",
-      "url": "https://www.lumibricks.com/products/ranger-camp-12014",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/6829be9c976086cdf9509a06ae0629d8.webp?v=1777545603",
-      "price": 30.8,
-      "from": 29.75
-    },
-    {
-      "t": "2026-09-01T04:43:18.837Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8737986019564,
-      "title": "Medieval Water Mill",
-      "url": "https://www.lumibricks.com/products/water-mill-1278pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9061.webp?v=1788233548",
-      "price": 56.25,
-      "from": 66
     }
   ]
 }

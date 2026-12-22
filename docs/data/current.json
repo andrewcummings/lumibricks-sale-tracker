@@ -1,30 +1,12 @@
 {
-  "generatedAt": "2026-12-18T14:53:21.344Z",
+  "generatedAt": "2026-12-22T03:44:50.928Z",
   "store": "https://www.lumibricks.com",
   "totals": {
     "products": 150,
-    "onSale": 2,
+    "onSale": 1,
     "maxDiscountPct": 12
   },
   "products": [
-    {
-      "id": 9319922434284,
-      "title": "Christmas Pub",
-      "handle": "christmas-pub-15014",
-      "url": "https://www.lumibricks.com/products/christmas-pub-15014",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Christmas_Pub_09.webp?v=1787821979",
-      "productType": "Town Life",
-      "price": 105.6,
-      "compareAt": 119.99,
-      "onSale": true,
-      "discountPct": 12,
-      "promo": "FIRSTORDER12",
-      "available": false,
-      "lowestEver": 105.6,
-      "atLowestEver": true,
-      "saleSince": "2026-09-01T04:43:18.837Z",
-      "firstSeen": "2026-09-01T04:43:18.837Z"
-    },
     {
       "id": 8732444786924,
       "title": "Chili Dog Trailer",
@@ -456,6 +438,24 @@
       "atLowestEver": false,
       "saleSince": null,
       "firstSeen": "2026-12-01T10:34:47.329Z"
+    },
+    {
+      "id": 9319922434284,
+      "title": "Christmas Pub",
+      "handle": "christmas-pub-15014",
+      "url": "https://www.lumibricks.com/products/christmas-pub-15014",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Christmas_Pub_09.webp?v=1787821979",
+      "productType": "Town Life",
+      "price": 119.99,
+      "compareAt": null,
+      "onSale": false,
+      "discountPct": 0,
+      "promo": null,
+      "available": true,
+      "lowestEver": 105.6,
+      "atLowestEver": false,
+      "saleSince": null,
+      "firstSeen": "2026-09-01T04:43:18.837Z"
     },
     {
       "id": 9344822313196,
@@ -1567,7 +1567,7 @@
       "onSale": false,
       "discountPct": 0,
       "promo": null,
-      "available": true,
+      "available": false,
       "lowestEver": 32,
       "atLowestEver": false,
       "saleSince": null,

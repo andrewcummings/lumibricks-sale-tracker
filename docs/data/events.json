@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-18T14:53:21.344Z",
+  "generatedAt": "2026-12-22T03:44:50.928Z",
   "events": [
+    {
+      "t": "2026-12-22T03:44:50.928Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8905360408812,
+      "title": "Old West Gold Mine",
+      "url": "https://www.lumibricks.com/products/gold-mine-f9077",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9077.webp?v=1788512810"
+    },
+    {
+      "t": "2026-12-22T03:44:50.928Z",
+      "source": "shopify",
+      "type": "SALE_END",
+      "id": 9319922434284,
+      "title": "Christmas Pub",
+      "url": "https://www.lumibricks.com/products/christmas-pub-15014",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Christmas_Pub_09.webp?v=1787821979",
+      "price": 119.99
+    },
+    {
+      "t": "2026-12-22T03:44:50.928Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 9319922434284,
+      "title": "Christmas Pub",
+      "url": "https://www.lumibricks.com/products/christmas-pub-15014",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Christmas_Pub_09.webp?v=1787821979"
+    },
     {
       "t": "2026-12-18T14:53:21.344Z",
       "source": "shopify",
@@ -5142,39 +5170,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9061.webp?v=1788233548",
       "price": 56.25,
       "from": 66
-    },
-    {
-      "t": "2026-09-01T04:43:18.837Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8130969764076,
-      "title": "Medieval Watchtower",
-      "url": "https://www.lumibricks.com/products/medieval-watchtower",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9027V2.0.webp?v=1788232950",
-      "price": 67.5,
-      "from": 79.2
-    },
-    {
-      "t": "2026-09-01T04:43:18.837Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8973539115244,
-      "title": "Medieval Troupe Carriage",
-      "url": "https://www.lumibricks.com/products/medieval-troupe-carriage-l9063",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/L9063.webp?v=1788233366",
-      "price": 56.25,
-      "from": 66
-    },
-    {
-      "t": "2026-09-01T04:43:18.837Z",
-      "source": "shopify",
-      "type": "PRICE_DROP",
-      "id": 8756237271276,
-      "title": "Medieval Tailor Shop",
-      "url": "https://www.lumibricks.com/products/medieval-tailor-shop-1994pcs",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9038.webp?v=1788233366",
-      "price": 71.5,
-      "from": 96.8
     }
   ]
 }

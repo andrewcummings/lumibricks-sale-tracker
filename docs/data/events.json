@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-23T00:16:59.699Z",
+  "generatedAt": "2026-12-24T16:16:50.981Z",
   "events": [
+    {
+      "t": "2026-12-24T16:16:50.981Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 9199088697580,
+      "title": "Ranger Camp",
+      "url": "https://www.lumibricks.com/products/ranger-camp-12014",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/6829be9c976086cdf9509a06ae0629d8.webp?v=1777545603"
+    },
     {
       "t": "2026-12-23T00:16:59.699Z",
       "source": "shopify",
@@ -5155,17 +5164,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/streetball_tour_bus_19010_3.jpg?v=1770299591",
       "price": 37.49,
       "from": 74.99
-    },
-    {
-      "t": "2026-09-01T12:22:24.043Z",
-      "source": "amazon",
-      "type": "PRICE_RISE",
-      "id": 9041065279724,
-      "title": "Western Bank Heist",
-      "url": "https://www.amazon.com/dp/B0FNMXGHXF",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/western_bank_heist_l9097_3.jpg?v=1769254370",
-      "price": 149.99,
-      "from": 127.99
     }
   ]
 }

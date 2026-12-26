@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-24T16:16:50.981Z",
+  "generatedAt": "2026-12-26T16:10:03.489Z",
   "events": [
+    {
+      "t": "2026-12-26T16:10:03.489Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8941147521260,
+      "title": "Horse Stable",
+      "url": "https://www.lumibricks.com/products/horse-stable-f9080",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9080.webp?v=1788517879"
+    },
     {
       "t": "2026-12-24T16:16:50.981Z",
       "source": "shopify",
@@ -5153,17 +5162,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/alpine_observatory_l9091_1.jpg?v=1756707352",
       "price": 134.99,
       "from": 114.74
-    },
-    {
-      "t": "2026-09-01T12:22:24.043Z",
-      "source": "amazon",
-      "type": "PRICE_DROP",
-      "id": 9119253364972,
-      "title": "Streetball Tour Bus (Retiring Soon)",
-      "url": "https://www.amazon.com/dp/B0G6J61J8R",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/streetball_tour_bus_19010_3.jpg?v=1770299591",
-      "price": 37.49,
-      "from": 74.99
     }
   ]
 }

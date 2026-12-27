@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-26T16:10:03.489Z",
+  "generatedAt": "2026-12-27T00:29:44.533Z",
   "events": [
+    {
+      "t": "2026-12-27T00:29:44.533Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8704376045804,
+      "title": "Police Patrol Car",
+      "url": "https://www.lumibricks.com/products/police-patrol-car-372pcs",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/F9043.webp?v=1786954464"
+    },
     {
       "t": "2026-12-26T16:10:03.489Z",
       "source": "shopify",
@@ -5151,17 +5160,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Lumibricks_Bamboo_House_L9075_-_3.jpg?v=1757061571",
       "price": 114.99,
       "from": 103.49
-    },
-    {
-      "t": "2026-09-01T12:22:24.043Z",
-      "source": "amazon",
-      "type": "PRICE_RISE",
-      "id": 8984717361388,
-      "title": "Alpine Observatory",
-      "url": "https://www.amazon.com/dp/B0FGPFGPMZ",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/alpine_observatory_l9091_1.jpg?v=1756707352",
-      "price": 134.99,
-      "from": 114.74
     }
   ]
 }

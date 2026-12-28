@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-27T00:29:44.533Z",
+  "generatedAt": "2026-12-28T05:49:27.292Z",
   "events": [
+    {
+      "t": "2026-12-28T05:49:27.292Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 9199088697580,
+      "title": "Ranger Camp",
+      "url": "https://www.lumibricks.com/products/ranger-camp-12014",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/6829be9c976086cdf9509a06ae0629d8.webp?v=1777545603"
+    },
     {
       "t": "2026-12-27T00:29:44.533Z",
       "source": "shopify",
@@ -5149,17 +5158,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/L9095.webp?v=1786954464",
       "price": 110.49,
       "from": 129.99
-    },
-    {
-      "t": "2026-09-01T12:22:24.043Z",
-      "source": "amazon",
-      "type": "PRICE_RISE",
-      "id": 8901501419756,
-      "title": "Bamboo House",
-      "url": "https://www.amazon.com/dp/B0F21DRX47",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Lumibricks_Bamboo_House_L9075_-_3.jpg?v=1757061571",
-      "price": 114.99,
-      "from": 103.49
     }
   ]
 }

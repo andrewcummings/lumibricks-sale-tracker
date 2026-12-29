@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-29T17:02:48.729Z",
+  "generatedAt": "2026-12-29T23:21:04.384Z",
   "events": [
+    {
+      "t": "2026-12-29T23:21:04.384Z",
+      "source": "shopify",
+      "type": "OUT_OF_STOCK",
+      "id": 8869585682668,
+      "title": "Steampunk Watch Tower",
+      "url": "https://www.lumibricks.com/products/steampunk-watch-tower-2744pcs-f9070",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/1_1200.webp?v=1786361007"
+    },
     {
       "t": "2026-12-29T17:02:48.729Z",
       "source": "shopify",
@@ -5143,17 +5152,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/interstellar_drive_in_18006_5.jpg?v=1761704620",
       "price": 119.99,
       "from": 101.99
-    },
-    {
-      "t": "2026-09-01T12:22:24.043Z",
-      "source": "amazon",
-      "type": "PRICE_DROP",
-      "id": 8982836773100,
-      "title": "Heritage Tram and Station",
-      "url": "https://www.amazon.com/dp/B0FF4FFCWH",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/L9084.webp?v=1788229911",
-      "price": 52.49,
-      "from": 59.99
     }
   ]
 }

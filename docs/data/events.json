@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-28T05:49:27.292Z",
+  "generatedAt": "2026-12-29T08:00:19.456Z",
   "events": [
+    {
+      "t": "2026-12-29T08:00:19.456Z",
+      "source": "shopify",
+      "type": "RESTOCK",
+      "id": 9344822313196,
+      "title": "Christmas Pub (Limited Edition Gift Set)",
+      "url": "https://www.lumibricks.com/products/christmas-pub-limited-edition-gift-set-15014-2",
+      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/2_5f3af4ea-bd23-43bd-9110-5a301a69309a.webp?v=1787824442"
+    },
     {
       "t": "2026-12-28T05:49:27.292Z",
       "source": "shopify",
@@ -5147,17 +5156,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/Gas_Station_F9065_2.jpg?v=1744092826",
       "price": 94.99,
       "from": 80.74
-    },
-    {
-      "t": "2026-09-01T12:22:24.043Z",
-      "source": "amazon",
-      "type": "PRICE_DROP",
-      "id": 9004339560684,
-      "title": "Game Stack",
-      "url": "https://www.amazon.com/dp/B0FGPZYZ86",
-      "image": "https://cdn.shopify.com/s/files/1/0631/7060/9388/files/L9095.webp?v=1786954464",
-      "price": 110.49,
-      "from": 129.99
     }
   ]
 }
